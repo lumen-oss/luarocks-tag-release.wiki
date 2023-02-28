@@ -11,6 +11,6 @@ Here are some example configurations:
 * [`telescope-manix`](https://github.com/mrcjkb/telescope-manix/blob/master/.github/workflows/release.yml)
 * [`nvim-possession`](https://github.com/gennaro-tedesco/nvim-possession/blob/main/.github/workflows/release.yml)
 
-## Basic workflow
+## Basic rolling release workflow
 
 * [`fzf-lua`](https://github.com/ibhagwan/fzf-lua/blob/main/.github/workflows/luarocks-release.yaml)
