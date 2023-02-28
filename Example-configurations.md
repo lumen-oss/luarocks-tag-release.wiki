@@ -13,4 +13,4 @@ Here are some example configurations:
 
 ## Basic workflow
 
-* [`fzf-lua`](https://github.com/ibhagwan/fzf-lua/blob/main/.github/workflows/luarocks-release.yml)
+* [`fzf-lua`](https://github.com/ibhagwan/fzf-lua/blob/main/.github/workflows/luarocks-release.yaml)
